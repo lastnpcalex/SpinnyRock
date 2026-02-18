@@ -81,8 +81,8 @@ button.on { background: #e07040; color: #1a1a2e; }
 <div class="controls">
   <div class="row">
     <label>hot:</label>
-    <input type="range" id="temp" min="0.1" max="5" step="0.1" value="2.3">
-    <span class="val" id="tempVal">2.3</span>
+    <input type="range" id="temp" min="0.1" max="5" step="0.01" value="2.27">
+    <span class="val" id="tempVal">2.27</span>
   </div>
   <div class="row">
     <label>rock size:</label>
@@ -114,7 +114,7 @@ const ctx = canvas.getContext('2d');
 let SIZE = 50;
 let grid = [];
 let running = true;
-let temp = 2.3;
+let temp = 2.27;
 let speed = 20;
 let drawVal = 1;
 let mouseDown = false;
@@ -245,7 +245,7 @@ const tempSlider = document.getElementById('temp');
 const tempVal = document.getElementById('tempVal');
 tempSlider.addEventListener('input', () => {
   temp = parseFloat(tempSlider.value);
-  tempVal.textContent = temp.toFixed(1);
+  tempVal.textContent = temp.toFixed(2);
 });
 
 const szSlider = document.getElementById('sz');
